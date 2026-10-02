@@ -22,16 +22,6 @@ Estou aprofundando meus conhecimentos em desenvolvimento de software e construin
   <img src="https://skillicons.dev/icons?i=java,js,html,css,mysql,postgres,git,github" />
 </p>
 
-## Projetos
-
-### Sistema de Gestão de Campanhas
-Sistema desenvolvido para aplicar conceitos de desenvolvimento web utilizando **HTML, CSS e JavaScript**.
-
-### Sistema em Java
-Projeto desenvolvido utilizando **Java**, com foco em **Programação Orientada a Objetos e operações CRUD**.
-
-> Outros projetos e experimentos serão adicionados conforme avanço na graduação e desenvolvo novas soluções.
-
 ---
 
 ### Um pouco além do código
