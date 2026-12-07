@@ -4,7 +4,7 @@ Sou estudante de **Engenharia de Software** e profissional da área de tecnologi
 
 Atualmente, trabalho com **gestão de tráfego pago e Meta Ads**, acompanhando métricas, analisando resultados e buscando oportunidades de otimização. Essa experiência fortaleceu minha visão analítica e despertou ainda mais meu interesse por tecnologia e soluções que unem dados, estratégia e eficiência.
 
-Gosto de entender como as coisas funcionam, identificar problemas e encontrar maneiras melhores de resolvê-los — seja por meio de código, automações ou análise de informações.
+Gosto de entender como as coisas funcionam, identificar problemas e encontrar maneiras melhores de resolvê-los, seja por meio de código, automações ou análise de informações.
 
 ## Atualmente
 
@@ -36,7 +36,7 @@ Minha experiência profissional também envolve:
 
 Acredito que a tecnologia vai além de escrever código. Ela também está em compreender cenários, trabalhar com informações e transformar necessidades reais em soluções eficientes.
 
-## 📫 Vamos nos conectar?
+## Vamos nos conectar?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/katrini-santos-292597265/)
 
